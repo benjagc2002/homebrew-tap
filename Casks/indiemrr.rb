@@ -1,6 +1,6 @@
 cask "indiemrr" do
-  version "0.1.0"
-  sha256 "ae07fe428bdcebcb07a108b03ded5c3206753d24b71eb561508523ff0054f44c"
+  version "0.1.1"
+  sha256 "b06fca898f10aa684fc698e167b3cdddb247ecdc43ddbd4b5f3bd0bbbd27ba90"
 
   url "https://github.com/benjagc2002/indiemrr/releases/download/v#{version}/IndieMRR.dmg"
   name "IndieMRR"
