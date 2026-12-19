@@ -1,6 +1,6 @@
 cask "reviewbar" do
-  version "0.1.0"
-  sha256 "06e1fe6e9be0c42cdcbef903fb1625d469b695a9d0ce4022a58a99584489b9e6"
+  version "0.1.1"
+  sha256 "4cb2582305f5bda4a2709da9b5a9d29205a611fd0ddbdb7d40b0ae0240c578d2"
 
   url "https://github.com/benjagc2002/reviewbar/releases/download/v#{version}/ReviewBar.dmg"
   name "ReviewBar"
